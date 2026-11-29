@@ -1,4 +1,4 @@
-# Tex AI — Neural Typesetting System
+# Tex AI — Generate IEEE-Format Research Papers & LaTeX from a Topic
 
 Autonomous LaTeX synthesis powered by Google Gemini. Generate comprehensive, IEEE-format research papers or convert plain text to professional LaTeX — all from your browser.
 
